@@ -108,6 +108,6 @@ La plupart de nos bases sont gratuites. Des DLC payants les complètent, à l'un
 </details>
 
 <div align="center">
-<sub>Written and maintained by <b>Krokodll</b>, technical lead at MLnow.</sub><br>
+<sub>Written and maintained by the <b>MLnow team</b>.</sub><br>
 <sub>MLnow is not approved, sponsored, or endorsed by Rockstar Games. Red Dead Redemption 2 is a trademark of Rockstar Games.</sub>
 </div>
