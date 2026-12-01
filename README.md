@@ -35,28 +35,17 @@ Every product page on [mlnow.store](https://mlnow.store) carries a technical she
 
 Most of what we ship starts free. Paid DLC extend a base, and each one can be bought on its own or in a bundle with the base and every DLC.
 
-```mermaid
-flowchart LR
-    base["Free base<br/>MLO or script"] --> dlc1["DLC<br/>bought alone"]
-    base --> dlc2["DLC<br/>bought alone"]
-    base --> bundle["Bundle<br/>base + every DLC"]
-```
+<p align="center">
+  <img src="assets/catalogue-model.svg" alt="A free base, extended by paid DLC bought on their own, or by a bundle with the base and every DLC" width="880">
+</p>
 
 Prices come from our Tebex store and nowhere else. A bundle only shows a saving when it is computed from the real prices of what it contains.
 
 ## How you receive a resource
 
-```mermaid
-sequenceDiagram
-    participant You
-    participant Store as mlnow.store
-    participant Tebex
-    participant Cfx as Cfx.re Portal
-    You->>Store: Get it (free or paid)
-    Store->>Tebex: Checkout, signed in with Cfx.re
-    Tebex->>Cfx: Grant the asset to your account
-    You->>Cfx: Download from Granted Assets
-```
+<p align="center">
+  <img src="assets/delivery.svg" alt="1. Get it on mlnow.store. 2. Check out with Tebex, signed in with Cfx.re. 3. Granted to the same account as your server key. 4. Download from the Cfx.re Portal, Granted Assets." width="880">
+</p>
 
 > [!IMPORTANT]
 > Sign in with the **same Cfx.re account as your server key**. Escrowed resources only start on servers owned by the account they were granted to.

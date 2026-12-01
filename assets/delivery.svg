@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="t d">
+  <title id="t">How you receive an MLnow resource</title>
+  <desc id="d">Get it on mlnow.store, check out with Tebex signed in with Cfx.re, the asset is granted to your Cfx.re account, download it from Granted Assets.</desc>
+  <style>
+    .bg{fill:#101113}.card{fill:#17181b;stroke:#2a2c31;stroke-width:1.5}
+    .n{font:800 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#101113}
+    .h{font:700 18px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f7f7f4}
+    .s{font:400 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#a6a7a6}
+    .arrow{stroke:#d4fa38;stroke-width:2;fill:none}
+  </style>
+  <rect class="bg" width="880" height="230" rx="18"/>
+  <g>
+    <rect class="card" x="30" y="40" width="185" height="150" rx="14"/>
+    <circle cx="58" cy="70" r="15" fill="#d4fa38"/><text class="n" x="58" y="75" text-anchor="middle">1</text>
+    <text class="h" x="46" y="118">Get it</text>
+    <text class="s" x="46" y="142">on mlnow.store,</text>
+    <text class="s" x="46" y="160">free or paid</text>
+  </g>
+  <path class="arrow" d="M219 115 h22 m-7 -6 l7 6 l-7 6"/>
+  <g>
+    <rect class="card" x="245" y="40" width="185" height="150" rx="14"/>
+    <circle cx="273" cy="70" r="15" fill="#d4fa38"/><text class="n" x="273" y="75" text-anchor="middle">2</text>
+    <text class="h" x="261" y="118">Check out</text>
+    <text class="s" x="261" y="142">with Tebex, signed in</text>
+    <text class="s" x="261" y="160">with your Cfx.re account</text>
+  </g>
+  <path class="arrow" d="M434 115 h22 m-7 -6 l7 6 l-7 6"/>
+  <g>
+    <rect class="card" x="460" y="40" width="185" height="150" rx="14"/>
+    <circle cx="488" cy="70" r="15" fill="#d4fa38"/><text class="n" x="488" y="75" text-anchor="middle">3</text>
+    <text class="h" x="476" y="118">Granted</text>
+    <text class="s" x="476" y="142">to the same account</text>
+    <text class="s" x="476" y="160">as your server key</text>
+  </g>
+  <path class="arrow" d="M649 115 h22 m-7 -6 l7 6 l-7 6"/>
+  <g>
+    <rect class="card" x="675" y="40" width="175" height="150" rx="14"/>
+    <circle cx="703" cy="70" r="15" fill="#d4fa38"/><text class="n" x="703" y="75" text-anchor="middle">4</text>
+    <text class="h" x="691" y="118">Download</text>
+    <text class="s" x="691" y="142">Cfx.re Portal,</text>
+    <text class="s" x="691" y="160">Granted Assets</text>
+  </g>
+</svg>
