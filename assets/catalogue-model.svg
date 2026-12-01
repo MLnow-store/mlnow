@@ -1,31 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t d">
   <title id="t">How the MLnow catalogue works</title>
-  <desc id="d">A free base, extended by paid DLC bought alone, or by a bundle with the base and every DLC.</desc>
+  <desc id="d">A bundle wraps the free base and every DLC in one purchase. Or take the free base and add only the DLC you need, one by one.</desc>
   <style>
-    .bg{fill:#101113}.card{fill:#17181b;stroke:#2a2c31;stroke-width:1.5}.base{fill:#17181b;stroke:#d4fa38;stroke-width:2}
-    .h{font:700 20px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f7f7f4}
-    .s{font:400 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#a6a7a6}
-    .tag{font:700 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#101113}
-    .line{stroke:#3a3d43;stroke-width:2;fill:none}
+    .bg{fill:#101113}
+    .bundle{fill:#131417;stroke:#d4fa38;stroke-width:2;stroke-dasharray:7 6}
+    .card{fill:#1a1b1f;stroke:#2c2e33;stroke-width:1.5}
+    .base{fill:#1a1b1f;stroke:#d4fa38;stroke-width:2}
+    .side{fill:#17181b;stroke:#2c2e33;stroke-width:1.5}
+    .h{font:700 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f7f7f4}
+    .s{font:400 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#a6a7a6}
+    .lead{font:600 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f7f7f4}
+    .tag{font:800 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#101113;letter-spacing:.5px}
+    .plus{font:300 30px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#d4fa38}
   </style>
   <rect class="bg" width="880" height="300" rx="18"/>
-  <rect class="base" x="40" y="100" width="230" height="100" rx="14"/>
-  <rect x="56" y="116" width="58" height="22" rx="11" fill="#d4fa38"/>
-  <text class="tag" x="85" y="131" text-anchor="middle">FREE</text>
-  <text class="h" x="56" y="166">Base</text>
-  <text class="s" x="56" y="188">MLO or script</text>
-  <path class="line" d="M270 150 H330 V60 H390"/>
-  <path class="line" d="M330 150 H390"/>
-  <path class="line" d="M330 150 V240 H390"/>
-  <rect class="card" x="390" y="25" width="220" height="70" rx="14"/>
-  <text class="h" x="408" y="56">DLC</text>
-  <text class="s" x="408" y="78">bought on its own</text>
-  <rect class="card" x="390" y="115" width="220" height="70" rx="14"/>
-  <text class="h" x="408" y="146">DLC</text>
-  <text class="s" x="408" y="168">bought on its own</text>
-  <rect class="card" x="390" y="205" width="450" height="70" rx="14"/>
-  <text class="h" x="408" y="236">Bundle</text>
-  <text class="s" x="408" y="258">base + every DLC, saving computed from real prices</text>
-  <text class="s" x="640" y="66">Prices come from</text>
-  <text class="s" x="640" y="86">our Tebex store only.</text>
+
+  <rect class="bundle" x="28" y="30" width="612" height="240" rx="18"/>
+  <rect x="48" y="48" width="78" height="24" rx="12" fill="#d4fa38"/>
+  <text class="tag" x="87" y="64" text-anchor="middle">BUNDLE</text>
+  <text class="lead" x="140" y="65">The base and every DLC, in one purchase</text>
+
+  <rect class="base" x="48" y="110" width="170" height="130" rx="14"/>
+  <rect x="64" y="126" width="54" height="22" rx="11" fill="#d4fa38"/>
+  <text class="tag" x="91" y="141" text-anchor="middle">FREE</text>
+  <text class="h" x="64" y="190">Base</text>
+  <text class="s" x="64" y="212">MLO or script</text>
+
+  <text class="plus" x="233" y="186" text-anchor="middle">+</text>
+
+  <rect class="card" x="248" y="110" width="170" height="130" rx="14"/>
+  <text class="h" x="264" y="190">DLC</text>
+  <text class="s" x="264" y="212">variant, furniture,</text>
+  <text class="s" x="264" y="229">linked script</text>
+
+  <text class="plus" x="433" y="186" text-anchor="middle">+</text>
+
+  <rect class="card" x="448" y="110" width="170" height="130" rx="14"/>
+  <text class="h" x="464" y="190">DLC</text>
+  <text class="s" x="464" y="212">every one released</text>
+  <text class="s" x="464" y="229">for this base</text>
+
+  <rect class="side" x="660" y="30" width="192" height="240" rx="18"/>
+  <text class="lead" x="680" y="66">Or one by one</text>
+  <text class="s" x="680" y="96">Take the free base,</text>
+  <text class="s" x="680" y="115">then add only the DLC</text>
+  <text class="s" x="680" y="134">you need.</text>
+  <line x1="680" y1="160" x2="832" y2="160" stroke="#2c2e33" stroke-width="1"/>
+  <text class="s" x="680" y="188">Prices come from our</text>
+  <text class="s" x="680" y="207">Tebex store only. A saving</text>
+  <text class="s" x="680" y="226">is shown only when real</text>
+  <text class="s" x="680" y="245">prices support it.</text>
 </svg>

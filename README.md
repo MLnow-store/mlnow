@@ -36,7 +36,7 @@ Every product page on [mlnow.store](https://mlnow.store) carries a technical she
 Most of what we ship starts free. Paid DLC extend a base, and each one can be bought on its own or in a bundle with the base and every DLC.
 
 <p align="center">
-  <img src="assets/catalogue-model.svg" alt="A free base, extended by paid DLC bought on their own, or by a bundle with the base and every DLC" width="880">
+  <img src="assets/catalogue-model.svg" alt="A bundle wraps the free base and every DLC in one purchase. Or take the free base and add only the DLC you need." width="880">
 </p>
 
 Prices come from our Tebex store and nowhere else. A bundle only shows a saving when it is computed from the real prices of what it contains.
