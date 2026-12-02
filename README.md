@@ -29,7 +29,7 @@
 |:-:|---|---|---|:-:|:-:|
 | 🗞 | **MLnow Journalist** | MLO, furnished interior and street facade | Saint-Denis | Free | Coming soon |
 
-Every product page on [mlnow.store](https://mlnow.store) carries a technical sheet measured on the shipped resource: streamed files, size on disk, largest texture dictionary, dependencies. Nothing on it is estimated; a value we have not measured yet is marked as such.
+When the store opens, every product page on [mlnow.store](https://mlnow.store) will carry a technical sheet measured on the shipped resource: streamed files, size on disk, largest texture dictionary, dependencies. Nothing on it will be estimated; a value we have not measured yet will be marked as such.
 
 ## How our catalogue works
 
@@ -93,7 +93,7 @@ New releases, DLC and updates are posted in [Discussions → Announcements](../.
 
 Ce dépôt est la vitrine publique de MLnow : annonces de sorties, notes produit, aide à l'installation. **Il ne contient aucun fichier de ressource** : nos MLO et nos scripts sont livrés uniquement par Cfx.re Asset Escrow, via Tebex.
 
-La plupart de nos bases sont gratuites. Des DLC payants les complètent, à l'unité ou en bundle avec la base. Pour recevoir une ressource, connectez-vous sur [mlnow.store](https://mlnow.store) avec le **même compte Cfx.re que votre clé serveur**, puis téléchargez-la depuis le Portail Cfx.re, rubrique <i>Granted Assets</i>.
+La plupart de nos bases sont gratuites. Des DLC payants les complètent, à l'unité ou en bundle avec la base. À l'ouverture de la boutique, pour recevoir une ressource, vous vous connecterez sur [mlnow.store](https://mlnow.store) avec le **même compte Cfx.re que votre clé serveur**, puis vous la téléchargerez depuis le Portail Cfx.re, rubrique <i>Granted Assets</i>.
 </details>
 
 <div align="center">
